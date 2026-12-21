@@ -132,9 +132,9 @@ dependencies = [
 
 [[package]]
 name = "cc"
-version = "1.14.0"
+version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e2c83b047f9bcb5587644e37662f4d130495e397921920a78a9f7508bb9f9fc9"
+checksum = "6bcc41d6ea6a5a81790848dd0b869637a838ca83a3947105d9d9e415cb25f915"
 dependencies = [
  "find-msvc-tools",
  "shlex",
@@ -680,7 +680,7 @@ dependencies = [
  "icu_normalizer_data",
  "icu_properties",
  "icu_provider",
- "smallvec 1.16.6",
+ "smallvec 1.16.7",
  "zerovec",
 ]
 
@@ -755,7 +755,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de"
 dependencies = [
  "idna_adapter",
- "smallvec 1.16.6",
+ "smallvec 1.16.7",
  "utf8_iter",
 ]
 
@@ -818,9 +818,9 @@ checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
 
 [[package]]
 name = "libc"
-version = "0.2.191"
+version = "0.2.192"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "65cd87c9a6d60536580b316ad985726104730a5151c99845f2490428ef91240a"
+checksum = "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308"
 
 [[package]]
 name = "linked-hash-map"
@@ -1075,9 +1075,9 @@ dependencies = [
 
 [[package]]
 name = "openssl"
-version = "0.10.82"
+version = "0.10.83"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4de8111e94a56adca7ebfe6c365b6d42f99deb69b74b6becacd4204e2f193aa2"
+checksum = "5afbb421262f92493420c49d81f59a59357241666f42859ed77403785685df51"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if 1.0.5",
@@ -1106,9 +1106,9 @@ checksum = "7e036b411754132fd6b74e94b74e9a13c5cf606fa93d1885c35860d3060820b1"
 
 [[package]]
 name = "openssl-sys"
-version = "0.9.118"
+version = "0.9.119"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "19c413d6ec9ebaf5e1c829d355cb3e9f783778d700f135be0921d52fce3c60ae"
+checksum = "22848cd05d6e4ca75458b03a9723dfec6c9d8827032e53a0d1dc32f2a6e06608"
 dependencies = [
  "cc",
  "libc",
@@ -1731,9 +1731,9 @@ dependencies = [
 
 [[package]]
 name = "smallvec"
-version = "1.16.6"
+version = "1.16.7"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3244542535d5de959d90ec55d1b5ff0fd2bb7b1310223907d5f11932847f7b59"
+checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
 
 [[package]]
 name = "stable_deref_trait"
